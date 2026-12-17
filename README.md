@@ -6,11 +6,11 @@ I engineer systems from bare-metal up to the terminal—running a declarative ze
 
 #### 🛠️ What I'm Building
 
-- [**miru**](https://github.com/hononeko/miru) ([site](https://miru.hononeko.app/)) — Fast, security-hardened media server monitor and analytics platform for Plex, Jellyfin, and Silo built with Kotlin/Ktor, Rust, and SvelteKit.
+- [**miru**](https://github.com/hononeko/miru) ([site](https://hononeko.app/miru/)) — Fast, security-hardened media server monitor and analytics platform for Plex, Jellyfin, and Silo built with Kotlin/Ktor, Rust, and SvelteKit.
 - [**homelab-k8s**](https://github.com/vehkiya/homelab-k8s) — 4-node bare-metal Kubernetes cluster on Talos Linux, Cilium eBPF default-deny, GitOps (ArgoCD & OpenTofu), and zero-trust security.
-- [**koshin**](https://github.com/hononeko/koshin) ([site](https://koshin.hononeko.app/)) — Stateless, scale-to-zero Renovate CLI orchestrator powered by Kotlin, Ktor, NATS JetStream, and Valkey.
+- [**koshin**](https://github.com/hononeko/koshin) ([site](https://hononeko.app/koshin/)) — Stateless, scale-to-zero Renovate CLI orchestrator powered by Kotlin, Ktor, NATS JetStream, and Valkey.
 - [**traefik-plugin-cloudflare-realip**](https://github.com/hononeko/traefik-plugin-cloudflare-realip) — Traefik middleware plugin safely restoring real client IPs from Cloudflare proxy headers to eliminate spoofing and ban-evasion vectors.
-- [**sshx**](https://github.com/hononeko/sshx) ([site](https://sshx.hononeko.app/)) & [**doppel**](https://github.com/hononeko/doppel) ([site](https://doppel.hononeko.app/)) — Terminal-first developer utilities built with Go and the Charm TUI stack.
+- [**sshx**](https://github.com/hononeko/sshx) ([site](https://hononeko.app/sshx/)) & [**doppel**](https://github.com/hononeko/doppel) ([site](https://hononeko.app/doppel/)) — Terminal-first developer utilities built with Go and the Charm TUI stack.
 
 ---
 
